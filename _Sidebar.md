@@ -1,17 +1,16 @@
 [[Home]]
 
-### **Project Overview**
+## **Project Overview**
 - [[Stock Market Data Processing on FPGA]]
 
-### **System Architecture**
+## **System Architecture**
 - [[Top-Level Entity ASM]]
 - [[Floating-Point Computation ASM]]
 
-### **Implementation Details**
+## **Implementation Details**
 - [[Testbench Results and FPGA Demonstration]]
 
-### **Reference Documents**
+## **Reference Documents**
 - [[Used Packages in the Design]]
 - [[Self-Checking Testbench]]
 - [[Timing and Performance Analysis]]
-
